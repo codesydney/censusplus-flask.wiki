@@ -3,8 +3,8 @@ Welcome to the Census+ wiki!
 # How to contribute to census+ project
 
 ### Stage 1:
-Making a separated project according to the introduction in:
-[How to contribute to census+ project](http://codesydney.blogspot.com.au/)
+Making a separated project.
+Please refer to [How to contribute to census+ project](http://codesydney.blogspot.com.au/) for details.
 
 ### Stage 2:
 Add your code to the separate project into this repository (Census+) as a module of Blueprint. 
