@@ -4,6 +4,7 @@ Welcome to the Census+ wiki!
 
 ### Stage 1:
 Making a separated project.
+
 Please refer to [How to contribute to census+ project](http://codesydney.blogspot.com.au/) for details.
 
 ### Stage 2:
