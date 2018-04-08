@@ -26,7 +26,12 @@ git push origin name_of_your_new_branch
 Then please send a message to [the Slack group](https://codesydney.slack.com/messages/C92UPETU1/).
 
 ### Stage 3:
-Adding more panels with tables and charts into result page of Census+. I will explain the used data structure and program structure later.
+Adding more panels with tables and charts into result page of Census+. 
+1. Go through [the metadata file](...) to pick up the data you are interested.
+
+2. Read the script censusplus/app/main/getpopulationdata.py. This script retrieves some census data regarding population and build a list, which include the information of tables and charts shown on the result page. 
+
+3. Create a new script, for example, censusplus/app/main/getemploymentdata.py to show more census data on the result page.
 
 ### Stage 4:
 To be determined.
