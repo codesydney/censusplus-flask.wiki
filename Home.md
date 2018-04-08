@@ -31,7 +31,7 @@ Adding more panels with tables and charts into the result page of Census+.
 
 (Before starting coding, please create a new branch from Census+ and work on the new branch. The new branch could be pushed and create pull request regularly, rather than submitting after all functions are realized. After a pull request is merged, please create a new branch from new master version and continue to work on the new branch again.)
 
-1. Go through the metadata file "metadata_stats_g.csv" in [here](https://github.com/codesydney/censusplus/tree/master/doc) to pick up the data you are interested in.
+1. Go through the metadata file "metadata_stats_g.csv" in [here](https://github.com/codesydney/censusplus/tree/master/doc) to pick up the data you are interested in. We could discuss in Slack to make sure that the required data is ready in Heroku database.
 
 The metadata file includes the following fields:
 sequential_id, (This is the field name for this data item)
