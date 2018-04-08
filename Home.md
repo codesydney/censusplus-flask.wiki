@@ -10,27 +10,28 @@ Please refer to [How to contribute to census+ project](http://codesydney.blogspo
 ### Stage 2:
 Add your code to the separate project into this repository (Census+) as a module of Blueprint. 
 
-Please try [this url](http://www.censusplus.com.au/population/details/Sydney) to see an example of population subproject. There are several subprojects embedded in Census+ which return information in JSON format.
+Please visit [this url](http://www.censusplus.com.au/population/details/Sydney) to see an example of the population subproject. There are several subprojects embedded in Census+ which return information in JSON format.
 
 The suggested steps are as follows: 
 1. Create a new branch from Census+. 
 First, clone the whole [censusplus repository](https://github.com/codesydney/censusplus.git) from Github to the new directory to a local machine. Second, create a new branch for yourself and switch to the new branch. The command is:
+
 git checkout -b name_of_your_new_branch.
-2. Add a new directory, named, say, employment, under directory app. There are already two subprojects, i.e., population and birthrate. 
+2. Add a new directory, named, say, employment, under the directory app. There are already two subprojects, i.e., population and birthrate. 
 3. Copy scripts in the separate project built in stage 1, for example, censusplus_nsw_employmentrate, to this directory.
-4. Modify "__init__.py" under directory employment according to the file "__init__.py" in directory population or birthrate. This is a creation of Blueprint module.
+4. Modify "__init__.py" under directory employment according to the file "__init__.py" in directory population or birthrate. This is the creation of a Blueprint module.
 5. Modify "__init__.py" under directory app. Add statements "from employment import ..." and "app.register_blueprint(...)" to register your Blueprint module into the app.
-6. Run Census+ on your computer. Your part could be visited by URL like http://127.0.0.1:5000/employment/details/Sydney. If there are errors, please refer to the program under the directory population or birthrate to fix them. Or ask in the Slack group, if you have any problem. 
+6. Run Census+ on your computer. Your part could be visited through a URL that looks like http://127.0.0.1:5000/employment/details/Sydney. If there are errors, please refer to the program under the directory population or birthrate to fix them, or ask in the Slack group, if you have any problems. 
 7. Submit your branch to GitHub and create a pull requirement. The command is:
-git push origin name_of_your_new_branch
-Then please send a message to [the Slack group](https://codesydney.slack.com/messages/C92UPETU1/).
+"git push origin name_of_your_new_branch",
+then please send a message to [the Slack group](https://codesydney.slack.com/messages/C92UPETU1/).
 
 ### Stage 3:
 Adding more panels with tables and charts into the result page of Census+. 
 
 (Before starting coding, please create a new branch from Census+ and work on the new branch. The new branch could be pushed and create pull request regularly, rather than submitting after all functions are realized. After a pull request is merged, please create a new branch from new master version and continue to work on the new branch again.)
 
-1. Go through the metadata file "metadata_stats_g.csv" in [here](https://github.com/codesydney/censusplus/tree/master/doc) to pick up the data you are interested.
+1. Go through the metadata file "metadata_stats_g.csv" in [here](https://github.com/codesydney/censusplus/tree/master/doc) to pick up the data you are interested in.
 
 The metadata file includes the following fields:
 sequential_id, (This is the field name for this data item)
@@ -47,7 +48,7 @@ Populations (described as Total Persons) of suburbs are in the field G3 of table
 
 Until now, the data items G1 to G36 have already been shown on the result page. 
 
-The data in ssc_g01, ssc_g02 and ssc_g03 has already been uploaded to Heroku. So I suggest to pick up some data from these three tables first. And in the future, we plan to combine all data items (from G1 to G8616) into ssc_g01.
+The data in ssc_g01, ssc_g02 and ssc_g03 has already been uploaded to Heroku, so I suggest you to pick up some data from these three tables first. In the future, we plan to combine all data items (from G1 to G8616) into ssc_g01.
 
 2. Read the script censusplus/app/main/getpopulationdata.py. 
 
@@ -57,7 +58,7 @@ And the list will be put into censusplus/app/main/template/result.html and becom
 
 to-do: explaining the structure of the list.
 
-3. Create a new script, for example, censusplus/app/main/getlanguagedata.py to show more census data item (for example, data item G61-G66 regarding langauge in the metadata file) on the result page. After the new code is uploaded to Heroku, the work in this stage can be seen under [censusplus.com.au](http://www.censusplus.com.au/).
+3. Create a new script, for example, "censusplus/app/main/getlanguagedata.py", to show more census data items (for example, the data item G61-G66 regarding langauge in the metadata file) on the result page. After the new code is uploaded to Heroku, the work in this stage can be seen under [censusplus.com.au](http://www.censusplus.com.au/).
 
 
 ### Stage 4:
