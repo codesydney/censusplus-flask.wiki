@@ -14,12 +14,16 @@ Please try [this url](http://www.censusplus.com.au/population/details/Sydney) to
 
 The suggested steps are as follows: 
 1. Create a new branch from Census+. 
+First, clone the whole [censusplus repository](https://github.com/codesydney/censusplus.git) from Github to the new directory to a local machine. Second, create a new branch for yourself and switch to the new branch. The commands are:
+git checkout -b name_of_your_new_branch.
 2. Add a new directory, named, say, employment, under directory app. There are already two subprojects, i.e., population and birthrate. 
-3. Copy your scripts in censusplus_nsw_employmentrate to this directory.
+3. Copy scripts in the separate project built in stage 1, for example, censusplus_nsw_employmentrate, to this directory.
 4. Modify "__init__.py" under directory employment according to the file "__init__.py" in directory population or birthrate. This is a creation of Blueprint module.
 5. Modify "__init__.py" under directory app. Add statements "from employment import ..." and "app.register_blueprint(...)" to register your Blueprint module into the app.
 6. Run Census+ on your computer. Your part could be visited by URL like http://127.0.0.1:5000/employment/details/Sydney. If there are errors, please refer to the program under the directory population or birthrate to fix them. Or ask in the Slack group, if you have any problem. 
-7. Submit your branch to GitHub and create a pull requirement. Then please send a message here.
+7. Submit your branch to GitHub and create a pull requirement. The command is:
+git push origin name_of_your_new_branch
+Then please send a message to [the Slack group](https://codesydney.slack.com/messages/C92UPETU1/).
 
 ### Stage 3:
 Adding more panels with tables and charts into result page of Census+. I will explain the used data structure and program structure later.
