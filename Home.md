@@ -14,7 +14,7 @@ Please try [this url](http://www.censusplus.com.au/population/details/Sydney) to
 
 The suggested steps are as follows: 
 1. Create a new branch from Census+. 
-First, clone the whole [censusplus repository](https://github.com/codesydney/censusplus.git) from Github to the new directory to a local machine. Second, create a new branch for yourself and switch to the new branch. The commands are:
+First, clone the whole [censusplus repository](https://github.com/codesydney/censusplus.git) from Github to the new directory to a local machine. Second, create a new branch for yourself and switch to the new branch. The command is:
 git checkout -b name_of_your_new_branch.
 2. Add a new directory, named, say, employment, under directory app. There are already two subprojects, i.e., population and birthrate. 
 3. Copy scripts in the separate project built in stage 1, for example, censusplus_nsw_employmentrate, to this directory.
@@ -26,9 +26,9 @@ git push origin name_of_your_new_branch
 Then please send a message to [the Slack group](https://codesydney.slack.com/messages/C92UPETU1/).
 
 ### Stage 3:
-Adding more panels with tables and charts into result page of Census+. 
+Adding more panels with tables and charts into the result page of Census+. 
 
-(Before starting coding, please create a new branch from Census+ and work on the new branch. The new branch could be pushed and create pull request regularly, rather than submitting after all function is realized. After a pull request is merged, please create a new branch from new master version and continue to work on the new branch again.)
+(Before starting coding, please create a new branch from Census+ and work on the new branch. The new branch could be pushed and create pull request regularly, rather than submitting after all functions are realized. After a pull request is merged, please create a new branch from new master version and continue to work on the new branch again.)
 
 1. Go through the metadata file "metadata_stats_g.csv" in [here](https://github.com/codesydney/censusplus/tree/master/doc) to pick up the data you are interested.
 
@@ -43,17 +43,17 @@ column_heading_description (Another brief description of the data item)
 For example the row:
 G3,Tot_P_P,Total_Persons_Persons,G01,G01a,Persons
 means that: 
-Populations (described as Total Persons Persons) of suburbs are in the field G3 of table census_2016_data.ssc_g01.
+Populations (described as Total Persons) of suburbs are in the field G3 of table census_2016_data.ssc_g01.
 
-Until now, the data items G1 to G36 have already shown on the result page. 
+Until now, the data items G1 to G36 have already been shown on the result page. 
 
-The data in ssc_g01, ssc_g02 and ssc_g03 has already uploaded to Heroku. So I suggest to pick up some data from these three tables first. And in the future, we plan to combine all data items (from G1 to G8616) into ssc_g01.
+The data in ssc_g01, ssc_g02 and ssc_g03 has already been uploaded to Heroku. So I suggest to pick up some data from these three tables first. And in the future, we plan to combine all data items (from G1 to G8616) into ssc_g01.
 
 2. Read the script censusplus/app/main/getpopulationdata.py. 
 
 The script retrieves some census data regarding population and returns a list (response2_list), which includes the information of tables and charts shown on the result page. The returned list is used by censusplus/app/main/view.py. See the following line in function index():        
 result_data = get_population_data(input_ssc, input_suburb);
-And the list will be put into censusplus/app/main/template/result.html and becomes tables and charts. See the code after "{% for item in result_data %}" in the result.html
+And the list will be put into censusplus/app/main/template/result.html and become tables and charts. See the code after "{% for item in result_data %}" in the result.html
 
 to-do: explaining the structure of the list.
 
