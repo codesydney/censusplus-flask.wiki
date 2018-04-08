@@ -46,7 +46,9 @@ Until now, the data items G1 to G36 have already shown on the result page.
 
 The data in ssc_g01, ssc_g02 and ssc_g03 has already uploaded to Heroku. So I suggest to pick up some data from these three tables first. And in the future, we plan to combine all data items (from G1 to G8616) into ssc_g01.
 
-2. Read the script censusplus/app/main/getpopulationdata.py. The script retrieves some census data regarding population and returns a list, which includes the information of tables and charts shown on the result page. The returned list is used by censusplus/app/main/view.py. See the following line in function index():        
+2. Read the script censusplus/app/main/getpopulationdata.py. 
+
+The script retrieves some census data regarding population and returns a list, which includes the information of tables and charts shown on the result page. The returned list is used by censusplus/app/main/view.py. See the following line in function index():        
 result_data = get_population_data(input_ssc, input_suburb);
 And the list will be put into censusplus/app/main/template/result.html and becomes tables and charts. See the code after "{% for item in result_data %}" in the result.html
 
