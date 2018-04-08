@@ -27,6 +27,7 @@ Then please send a message to [the Slack group](https://codesydney.slack.com/mes
 
 ### Stage 3:
 Adding more panels with tables and charts into result page of Census+. 
+(Before starting coding, please create a new branch from Census+ and work on the new branch. The new branch could be pushed and create pull request regularly, rather than submitting after all function is realized. After a pull request is merged, please create a new branch from new master version and continue to work on the new branch again. )
 1. Go through the metadata file "metadata_stats_g.csv" in [here](https://github.com/codesydney/censusplus/tree/master/doc) to pick up the data you are interested.
 
 The metadata file includes the following fields:
