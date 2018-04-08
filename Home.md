@@ -27,9 +27,26 @@ Then please send a message to [the Slack group](https://codesydney.slack.com/mes
 
 ### Stage 3:
 Adding more panels with tables and charts into result page of Census+. 
-1. Go through [the metadata file](...) to pick up the data you are interested.
+1. Go through the metadata file "metadata_stats_g.csv" in [here](https://github.com/codesydney/censusplus/tree/master/doc) to pick up the data you are interested.
 
-2. Read the script censusplus/app/main/getpopulationdata.py. This script retrieves some census data regarding population and build a list, which include the information of tables and charts shown on the result page. 
+The metadata file includes the following fields:
+sequential_id, (This is the field name for this data item)
+short_id, (This is a short description of this data item) 
+long_id, (This is a long description of this data item and shown in panel heads on the result page)
+table_number, (This the table name, which includes this data item)
+profile_table, 
+column_heading_description (Another brief description of the data item)
+
+For example the row:
+G3,Tot_P_P,Total_Persons_Persons,G01,G01a,Persons
+means that: 
+Populations (described as Total Persons Persons) of suburbs are in the field G3 of table census_2016_data.ssc_g01.
+
+Until now, the data items G1 to G36 have already shown on the result page. 
+
+The data in ssc_g01, ssc_g02 and ssc_g03 has already uploaded to Heroku. So I suggest to pick up some data from these three tables first. And in the future, we plan to combine all data items (from G1 to G8616) into ssc_g01.
+
+2. Read the script censusplus/app/main/getpopulationdata.py. This script retrieves some census data regarding population and builds a list, which includes the information of tables and charts shown on the result page. 
 
 3. Create a new script, for example, censusplus/app/main/getemploymentdata.py to show more census data on the result page.
 
