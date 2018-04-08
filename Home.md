@@ -42,7 +42,9 @@ profile_table,
 column_heading_description (Another brief description of the data item)
 
 For example the row:
+
 G3,Tot_P_P,Total_Persons_Persons,G01,G01a,Persons
+
 means that: 
 Populations (described as Total Persons) of suburbs are in the field G3 of table census_2016_data.ssc_g01.
 
