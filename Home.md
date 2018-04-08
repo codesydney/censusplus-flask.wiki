@@ -57,7 +57,7 @@ And the list will be put into censusplus/app/main/template/result.html and becom
 
 to-do: explaining the structure of the list.
 
-3. Create a new script, for example, censusplus/app/main/getlanguagedata.py to show more census data item (for example, data item G61-G66 regarding langauge in the metadata file) on the result page.
+3. Create a new script, for example, censusplus/app/main/getlanguagedata.py to show more census data item (for example, data item G61-G66 regarding langauge in the metadata file) on the result page. After the new code is uploaded to Heroku, the work in this stage can be seen under [censusplus.com.au](http://www.censusplus.com.au/).
 
 
 ### Stage 4:
