@@ -58,7 +58,7 @@ The script retrieves some census data regarding population and returns a list (r
 result_data = get_population_data(input_ssc, input_suburb);
 And the list will be put into censusplus/app/main/template/result.html and become tables and charts. See the code after "{% for item in result_data %}" in the result.html
 
-The data structure returned from get_population_data is as follows. Now the data structure only support one table and one chart for each panel.
+The data structure returned from get_population_data is as follows. 
 ```
 [
     {
@@ -81,7 +81,7 @@ The data structure returned from get_population_data is as follows. Now the data
     }
 ]
 ```
-
+Now the data structure only support one table and one chart for each panel. The image chart_g3_01.png is created by create_population_chart_g3 in getpopulationdata.py based on related census data.
 
 3. Add new script.
 
