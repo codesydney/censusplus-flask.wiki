@@ -58,9 +58,34 @@ The script retrieves some census data regarding population and returns a list (r
 result_data = get_population_data(input_ssc, input_suburb);
 And the list will be put into censusplus/app/main/template/result.html and become tables and charts. See the code after "{% for item in result_data %}" in the result.html
 
-to-do: explaining the structure of the list.
+The data structure returned from get_population_data is as follows. Now the data structure only support one table and one chart for each panel.
+```
+[
+    {
+            no=1,
+            maptype=values,
+            description=Total Persons Persons,
+            id=g3,
+            type=Persons,
+            numoftable=1,
+            table=[
+                    [suburb, year, value],
+                    [Summer Hill, 2016, 7311.0]
+                    ]
+            numofchart=1,
+            chart=chart_g3_01.png,
+    },
+    {
+             no=2,
+              ...
+    }
+]
+```
 
-3. Create a new script, for example, "censusplus/app/main/getlanguagedata.py", to show more census data items (for example, the data item G61-G66 regarding langauge in the metadata file) on the result page. After the new code is uploaded to Heroku, the work in this stage can be seen under [censusplus.com.au](http://www.censusplus.com.au/).
+
+3. Add new script.
+
+Create a new script, for example, "censusplus/app/main/getlanguagedata.py", to add more item to the above data structure with no=4, no=5 and so on. Thus, more census data items (for example, the data item G61-G66 regarding langauge in the metadata file) can be shown on the result page. After the new code is uploaded to Heroku, the work in this stage can be seen under [censusplus.com.au](http://www.censusplus.com.au/).
 
 
 ### Stage 4:
