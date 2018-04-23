@@ -15,16 +15,15 @@ Please visit [this url](http://www.censusplus.com.au/population/details/Sydney) 
 The suggested steps are as follows: 
 1. Create a new branch from Census+. 
 First, clone the whole [censusplus repository](https://github.com/codesydney/censusplus.git) from Github to the new directory to a local machine. Second, create a new branch for yourself and switch to the new branch. The command is:
-
-git checkout -b name_of_your_new_branch.
-2. Add a new directory, named, say, employment, under the directory app. There are already two subprojects, i.e., population and birthrate. 
-3. Copy scripts in the separate project built in stage 1, for example, censusplus_nsw_employmentrate, to this directory.
-4. Modify "__init__.py" under directory employment according to the file "__init__.py" in directory population or birthrate. This is the creation of a Blueprint module.
-5. Modify "__init__.py" under directory app. Add statements "from employment import ..." and "app.register_blueprint(...)" to register your Blueprint module into the app.
-6. Run Census+ on your computer. Your part could be visited through a URL that looks like http://127.0.0.1:5000/employment/details/Sydney. If there are errors, please refer to the program under the directory population or birthrate to fix them, or ask in the Slack group, if you have any problems. 
+git checkout -b name_of_your_new_branch. <br>
+2. Add a new directory, named, say, employment, under the directory app. There are already two subprojects, i.e., population and birthrate. <br>
+3. Copy scripts in the separate project built in stage 1, for example, censusplus_nsw_employmentrate, to this directory.<br>
+4. Modify "__init__.py" under directory employment according to the file "__init__.py" in directory population or birthrate. This is the creation of a Blueprint module.<br>
+5. Modify "__init__.py" under directory app. Add statements "from employment import ..." and "app.register_blueprint(...)" to register your Blueprint module into the app.<br>
+6. Run Census+ on your computer. Your part could be visited through a URL that looks like http://127.0.0.1:5000/employment/details/Sydney. If there are errors, please refer to the program under the directory population or birthrate to fix them, or ask in the Slack group, if you have any problems. <br>
 7. Submit your branch to GitHub and create a pull requirement. The command is:
 "git push origin name_of_your_new_branch",
-then please send a message to [the Slack group](https://codesydney.slack.com/messages/C92UPETU1/).
+then please send a message to [the Slack group](https://codesydney.slack.com/messages/C92UPETU1/).<br>
 
 ### Stage 3:
 Adding more panels with tables and charts into the result page of Census+. 
